@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>崩壊スターレイル キャラクタークイズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <p class="eyebrow">HONKAI STAR RAIL</p>
+    <h1>全キャラ名前言えるかな？</h1>
+    <p class="subtitle">CHARACTER QUIZ</p>
+  </header>
+
+  <main class="container">
+
+    <section class="quiz-panel">
+      <div class="panel-header">
+        <span>記憶の記録</span>
+        <div class="status">
+          <span id="progress">0 / 0</span>
+          <span id="timer">00:00</span>
+          <span id="remaining">残り 0</span>
+        </div>
+      </div>
+
+      <div class="answer-area">
+        <input id="answerInput" placeholder="キャラクター名を入力">
+        <button id="answerButton">回答</button>
+      </div>
+
+      <div class="message" id="message">
+        キャラクター情報を準備しています。
+      </div>
+
+      <div class="control-buttons">
+        <button id="restartButton">最初からやり直す</button>
+        <button id="shareButton">結果をシェア</button>
+      </div>
+
+      <div class="sub-buttons">
+        <button id="hintButton">ヒント</button>
+        <button id="solvedButton">正解済み</button>
+        <button id="unsolvedButton">未回答</button>
+        <button id="allButton">全キャラ表示</button>
+      </div>
+    </section>
+
+    <section class="collection">
+      <div class="section-heading">
+        <h2>CHARACTER COLLECTION</h2>
+      </div>
+
+      <div id="characterGrid" class="character-grid"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
