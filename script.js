@@ -52,7 +52,7 @@ const characterData = [
   ["kafka", "カフカ", "Kafka", "かふか"],
   ["lingsha", "霊砂", "Lingsha", "れいさ"],
   ["luocha", "羅刹", "Luocha", "らせつ"],
-  ["mortenax-blade", "千冶・刃", "Mortenax BBBBlde, せんや・じん"],
+  ["mortenax-blade", "千冶・刃", "Mortenax Blade", "せんや・じん"],
   ["mydei", "モーディス", "Mydei", "もーでぃす"],
   ["pearl", "パール", "Pearl", "ぱーる"],
   ["phainon", "ファイノン", "Phainon", "ふぁいのん"],
