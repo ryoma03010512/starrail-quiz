@@ -6,15 +6,15 @@
 
 const characterData = [
   ["acheron", "黄泉", "Acheron", "よみ"],
-  ["aeon-aha", "アッハ", "Aeon Aha", "あっは"],
+  ["aeon-aha", "アッハ", "Aeon Aha", "あっは",["星神アッハ", "あいおーんあっは"]],
   ["aglaea", "アグライア", "Aglaea", "あぐらいあ"],
   ["anaxa", "アナイクス", "Anaxa", "あないくす"],
   ["archer", "アーチャー", "Archer", "あーちゃー"],
   ["argenti", "アルジェンティ", "Argenti", "あるじぇんてぃ"],
   ["ashveil", "不死途", "Ashveil", "しなず"],
-  ["astra-yao", "アストラ・ヤオ", "Astra Yao", "あすとら・やお"],
+  ["astra-yao", "アストラ・ヤオ", "Astra Yao", "あすとら・やお", ["アストラ","あすとら"]],
   ["aventurine", "アベンチュリン", "Aventurine", "あべんちゅりん"],
-  ["aventurine-waveflair", "アベンチュリン・波と戯れる夏", "Aventurine Waveflair", "あべんちゅりん・なみとたわむれるなつ"],
+  ["aventurine-waveflair", "アベンチュリン・波と戯れる夏", "Aventurine Waveflair", "あべんちゅりん・なみとたわむれるなつ",["水着アベンチュリン","みずぎあべんちゅりん","海ンチュリン","うみんちゅりん"]],
   ["bailu", "白露", "Bailu", "びゃくろ"],
   ["black-swan", "ブラックスワン", "Black Swan", "ぶらっくすわん"],
   ["blade", "刃", "Blade", "じん"],
@@ -28,9 +28,9 @@ const characterData = [
   ["dan-heng-il", "丹恒・飲月", "Dan Heng Imbibitor Lunae", "たんこう・いんげつ"],
   ["dan-heng-permansor", "丹恒・騰荒", "Dan Heng Permansor Terrae", "たんこう・とうこう"],
   ["trailblazer-destruction", "開拓者・壊滅", "Destruction Trailblazer", "かいたくしゃ・かいめつ"],
-  ["dr-ratio", "Dr.レイシオ", "Dr. Ratio", "どくたー・れいしお"],
+  ["dr-ratio", "Dr.レイシオ", "Dr. Ratio", "どくたー・れいしお",["ドクターレイシオ","どくたーれいしお"]],
   ["trailblazer-elation", "開拓者・愉悦", "Elation Trailblazer", "かいたくしゃ・ゆえつ"],
-  ["ellen", "エレン", "Ellen", "えれん"],
+  ["ellen", "エレン", "Ellen", "えれん",["エレン・ジョー","えれん・じょー","エレンジョー","えれんじょー"]],
   ["evanescia", "緋英", "Evanescia", "ひえい"],
   ["evernight", "長夜月", "Evernight", "ながよづき"],
   ["feixiao", "飛霄", "Feixiao", "ひしょう"],
@@ -38,10 +38,10 @@ const characterData = [
   ["fu-xuan", "符玄", "Fu Xuan", "ふげん"],
   ["fugue", "帰忘の流離人", "Fugue", "きぼうのさすらいびと"],
   ["gepard", "ジェパード", "Gepard", "じぇぱーど"],
-  ["gilgamesh", "ギルガメッシュ", "Gilgamesh", "ぎるがめっしゅ"],
+  ["gilgamesh", "ギルガメッシュ", "Gilgamesh", "ぎるがめっしゅ",["AUO","英雄王"]],
   ["trailblazer-harmony", "開拓者・調和", "Harmony Trailblazer", "かいたくしゃ・ちょうわ"],
   ["himeko", "姫子", "Himeko", "ひめこ"],
-  ["himeko-nova", "姫子・旅立ち", "Himeko Nova", "ひめこ・たびだち"],
+  ["himeko-nova", "姫子・旅立ち", "Himeko Nova", "ひめこ・たびだち",["旅姫子","たびひめこ"]],
   ["huohuo", "フォフォ", "Huohuo", "ふぉふぉ"],
   ["hyacine", "ヒアンシー", "Hyacine", "ひあんしー"],
   ["hysilens", "セイレンス", "Hysilens", "せいれんす"],
@@ -52,7 +52,7 @@ const characterData = [
   ["kafka", "カフカ", "Kafka", "かふか"],
   ["lingsha", "霊砂", "Lingsha", "れいさ"],
   ["luocha", "羅刹", "Luocha", "らせつ"],
-  ["mortenax-blade", "千冶・刃", "Mortenax Blade", "せんや・じん"],
+  ["mortenax-blade", "千冶・刃", "Mortenax Blade", "せんや・じん",["せんやじん"]],
   ["mydei", "モーディス", "Mydei", "もーでぃす"],
   ["pearl", "パール", "Pearl", "ぱーる"],
   ["phainon", "ファイノン", "Phainon", "ふぁいのん"],
@@ -61,8 +61,8 @@ const characterData = [
   ["trailblazer-remembrance", "開拓者・記憶", "Remembrance Trailblazer", "かいたくしゃ・きおく"],
   ["rin-tohsaka", "遠坂凛", "Rin Tohsaka", "とおさかりん"],
   ["robin", "ロビン", "Robin", "ろびん"],
-  ["robin-summeretto", "ロビン・夏空の歌", "Robin Summeretto", "ろびん・なつぞらのうた"],
-  ["ruan-mei", "ルアン・メェイ", "Ruan Mei", "るあん・めぇい"],
+  ["robin-summeretto", "ロビン・夏空の歌", "Robin Summeretto", "ろびん・なつぞらのうた",["水着ロビン","みずぎろびん"]],
+  ["ruan-mei", "ルアン・メェイ", "Ruan Mei", "るあん・めぇい",["ルアンメェイ","るあんめぇい"]],
   ["saber", "セイバー", "Saber", "せいばー"],
   ["seele", "ゼーレ", "Seele", "ぜーれ"],
   ["silver-wolf", "銀狼", "Silver Wolf", "ぎんろう"],
@@ -71,7 +71,7 @@ const characterData = [
   ["sparxie", "火花", "Sparxie", "ひばな"],
   ["sunday", "サンデー", "Sunday", "さんでー"],
   ["the-dahlia", "ダリア", "The Dahlia", "だりあ"],
-  ["the-herta", "マダム・ヘルタ", "The Herta", "まだむ・へるた"],
+  ["the-herta", "マダム・ヘルタ", "The Herta", "まだむ・へるた",["マダムヘルタ","まだむへるた"]],
   ["topaz", "トパーズ＆カブ", "Topaz & Numby", "とぱーずあんどかぶ"],
   ["tribbie", "トリビー", "Tribbie", "とりびー"],
   ["welt", "ヴェルト", "Welt", "ゔぇると"],
@@ -105,13 +105,17 @@ const characterData = [
 ];
 
 
-const characters = characterData.map(([id, name, englishName, reading]) => ({
-  id,
-  name,
-  aliases: [englishName, reading].filter(Boolean),
-  image: "",
-  hint: "キャラクター名を思い出してみよう！"
-}));
+const characters = characterData.map(
+  ([id, name, englishName, reading, customAliases]) => ({
+    id,
+    name,
+    aliases: customAliases !== undefined
+      ? customAliases
+      : [englishName, reading].filter(Boolean),
+    image: "",
+    hint: "キャラクター名を思い出してみよう！"
+  })
+);
 
 
 /* =================================
