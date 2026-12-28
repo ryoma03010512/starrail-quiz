@@ -9,9 +9,14 @@
 
 body {
   margin: 0;
-  background: #e8e5dc;
-  color: #34485a;
+  background:
+    radial-gradient(ellipse at 50% 0%, #25234b 0%, transparent 55%),
+    radial-gradient(circle at 10% 40%, #172443 0%, transparent 35%),
+    radial-gradient(circle at 90% 80%, #241b3d 0%, transparent 35%),
+    #080b18;
+  color: #e5e3f2;
   font-family: "Yu Gothic", "Meiryo", sans-serif;
+  min-height: 100vh;
 }
 
 /* =================================
@@ -20,26 +25,30 @@ body {
 
 .header {
   text-align: center;
-  padding: 30px 15px 15px;
+  padding: 38px 15px 20px;
 }
 
 .eyebrow {
   font-family: Georgia, serif;
   font-size: 10px;
-  letter-spacing: 3px;
-  color: #a58c61;
+  letter-spacing: 4px;
+  color: #c5a96d;
 }
 
 .header h1 {
   font-family: serif;
-  font-size: 27px;
+  font-size: 30px;
   font-weight: normal;
-  margin: 12px 0;
+  letter-spacing: 2px;
+  margin: 14px 0;
+  color: #f0e9d8;
+  text-shadow: 0 0 18px #8c7bc966;
 }
 
 .subtitle {
   font-size: 11px;
-  color: #8b8b83;
+  color: #9295b5;
+  letter-spacing: 1px;
 }
 
 /* =================================
@@ -56,27 +65,29 @@ body {
 ================================= */
 
 .quiz-panel {
-  background: #f5f0e5;
-  border: 1px solid #cfc5b2;
-  padding: 12px;
+  background: linear-gradient(145deg, #171d35, #101528);
+  border: 1px solid #454267;
+  padding: 16px;
   margin-top: 10px;
+  box-shadow: 0 8px 30px #00000055;
 }
 
 .panel-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #ddd3c2;
-  padding-bottom: 10px;
+  border-bottom: 1px solid #454267;
+  padding-bottom: 12px;
   font-family: serif;
-  font-size: 12px;
+  font-size: 13px;
+  color: #e8d9b4;
 }
 
 .status {
   display: flex;
   gap: 12px;
   font-size: 10px;
-  color: #a2783d;
+  color: #d5b878;
 }
 
 /* =================================
@@ -86,38 +97,49 @@ body {
 .answer-area {
   display: flex;
   gap: 7px;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
 .answer-area input {
   flex: 1;
   min-width: 0;
-  padding: 10px;
-  border: 1px solid #d3cbbc;
-  background: #fbf9f4;
+  padding: 11px;
+  border: 1px solid #454b70;
+  background: #0b1021;
+  color: #f0edf9;
   font-size: 14px;
-  outline-color: #486779;
+  outline-color: #9b8bd4;
+}
+
+.answer-area input::placeholder {
+  color: #747995;
 }
 
 button {
   cursor: pointer;
-  border: 1px solid #c8bda9;
-  background: #f9f5ec;
-  color: #34485a;
-  padding: 8px 12px;
+  border: 1px solid #514d76;
+  background: #202541;
+  color: #dedcf0;
+  padding: 9px 13px;
   font-size: 11px;
   transition: 0.2s;
 }
 
 button:hover {
-  background: #e5ddce;
+  background: #39365d;
+  border-color: #a99ad8;
+  color: #fff;
 }
 
 #answerButton {
-  background: #344f61;
+  background: linear-gradient(135deg, #7565a8, #4d527e);
   color: white;
-  border: none;
+  border: 1px solid #a99bd3;
   min-width: 60px;
+}
+
+#answerButton:hover {
+  background: linear-gradient(135deg, #9783ca, #626b9e);
 }
 
 /* =================================
@@ -128,15 +150,15 @@ button:hover {
   min-height: 28px;
   padding-top: 9px;
   font-size: 11px;
-  color: #8a857b;
+  color: #999bb8;
 }
 
 .message.success {
-  color: #43835e;
+  color: #82d9bd;
 }
 
 .message.error {
-  color: #b15e52;
+  color: #f08c9a;
 }
 
 /* =================================
@@ -156,20 +178,21 @@ button:hover {
 ================================= */
 
 .collection {
-  margin-top: 20px;
+  margin-top: 24px;
   padding-bottom: 40px;
 }
 
 .section-heading {
-  border-bottom: 1px solid #c8bdab;
-  margin-bottom: 10px;
+  border-bottom: 1px solid #454267;
+  margin-bottom: 12px;
 }
 
 .section-heading h2 {
   font-family: Georgia, serif;
-  font-size: 12px;
-  letter-spacing: 1px;
+  font-size: 13px;
+  letter-spacing: 2px;
   font-weight: normal;
+  color: #d8c38f;
 }
 
 /* =================================
@@ -179,13 +202,13 @@ button:hover {
 .character-grid {
   display: grid;
   grid-template-columns: repeat(10, minmax(0, 1fr));
-  gap: 5px;
+  gap: 6px;
 }
 
 .character-card {
   aspect-ratio: 0.85;
-  background: #f5eddf;
-  border: 1px solid #d9a28a;
+  background: linear-gradient(145deg, #202541, #11182c);
+  border: 1px solid #62527b;
   padding: 4px;
 
   display: flex;
@@ -194,6 +217,13 @@ button:hover {
   justify-content: space-between;
 
   overflow: hidden;
+  transition: 0.2s;
+}
+
+.character-card:hover {
+  border-color: #d5b878;
+  background: linear-gradient(145deg, #303454, #191e38);
+  box-shadow: 0 0 12px #9b85d455;
 }
 
 .character-card img {
@@ -203,16 +233,17 @@ button:hover {
 }
 
 .character-card.unsolved {
-  border-color: #8cb8d0;
+  border-color: #536e91;
+  background: linear-gradient(145deg, #17253b, #10182a);
 }
 
 .character-card.unsolved .character-name {
-  color: #9e9a8e;
+  color: #9298b2;
 }
 
 .character-number {
   font-size: 7px;
-  color: #b3b4ae;
+  color: #9995b2;
   align-self: flex-start;
 }
 
@@ -221,6 +252,7 @@ button:hover {
   text-align: center;
   font-size: 9px;
   font-weight: bold;
+  color: #e6dfef;
   overflow-wrap: anywhere;
 }
 
@@ -248,4 +280,126 @@ button:hover {
     font-size: 9px;
   }
 
+}
+
+
+
+/* =================================
+   星空の背景演出
+================================= */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image:
+  radial-gradient(2px 2px at 3% 8%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 7% 25%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 11% 48%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 15% 72%, #d8c8ff 99%, transparent),
+  radial-gradient(2px 2px at 19% 15%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 23% 38%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 27% 60%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 31% 85%, #d8c8ff 99%, transparent),
+  radial-gradient(2px 2px at 35% 22%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 39% 45%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 43% 68%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 47% 92%, #d8c8ff 99%, transparent),
+  radial-gradient(2px 2px at 51% 12%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 55% 35%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 59% 58%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 63% 80%, #d8c8ff 99%, transparent),
+  radial-gradient(2px 2px at 67% 18%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 71% 42%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 75% 65%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 79% 88%, #d8c8ff 99%, transparent),
+  radial-gradient(2px 2px at 83% 10%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 87% 32%, #c9d9ff 99%, transparent),
+  radial-gradient(2px 2px at 91% 55%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 95% 78%, #d8c8ff 99%, transparent),
+  radial-gradient(1px 1px at 5% 95%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 13% 88%, #c9d9ff 99%, transparent),
+  radial-gradient(1px 1px at 21% 95%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 29% 5%, #d8c8ff 99%, transparent),
+  radial-gradient(1px 1px at 37% 75%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 45% 5%, #c9d9ff 99%, transparent),
+  radial-gradient(1px 1px at 53% 75%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 61% 5%, #d8c8ff 99%, transparent),
+  radial-gradient(1px 1px at 69% 95%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 77% 5%, #c9d9ff 99%, transparent),
+  radial-gradient(1px 1px at 85% 95%, #fff 99%, transparent),
+  radial-gradient(2px 2px at 93% 5%, #d8c8ff 99%, transparent),
+  radial-gradient(1px 1px at 17% 52%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 33% 30%, #c9d9ff 99%, transparent),
+  radial-gradient(1px 1px at 57% 50%, #fff 99%, transparent),
+  radial-gradient(1px 1px at 73% 30%, #d8c8ff 99%, transparent),
+  radial-gradient(1px 1px at 89% 72%, #fff 99%, transparent);
+
+  animation: starTwinkle 2.5s ease-in-out infinite alternate;
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes starTwinkle {
+  0% {
+    opacity: 0.35;
+  }
+
+  25% {
+    opacity: 0.9;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.45;
+  }
+}
+
+
+/* =================================
+   正解したキャラのレアリティ枠
+================================= */
+
+/* 星4：紫色 */
+.character-card.rarity-4 {
+  border: 2px solid #a77bdb;
+  box-shadow:
+    0 0 6px #a77bdb88,
+    inset 0 0 8px #a77bdb22;
+}
+
+/* 星5：金色 */
+.character-card.rarity-5 {
+  border: 2px solid #e5c46b;
+  box-shadow:
+    0 0 7px #e5c46b99,
+    inset 0 0 8px #e5c46b22;
+}
+
+/* フッターの注意書き */
+.site-footer {
+  margin-top: 40px;
+  padding: 20px 12px;
+  text-align: center;
+  color: #a9a9bd;
+  font-size: 12px;
+  line-height: 1.8;
+  opacity: 0.8;
+}
+
+.site-footer p {
+  margin: 4px 0;
 }
