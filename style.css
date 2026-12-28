@@ -403,3 +403,12 @@ body > * {
 .site-footer p {
   margin: 4px 0;
 }
+
+.site-description {
+  margin: 10px 0 25px;
+  text-align: center;
+  color: #c5c5dc;
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+}
