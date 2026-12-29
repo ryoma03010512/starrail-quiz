@@ -551,24 +551,39 @@ function restartQuiz() {
 ================================= */
 
 async function shareResult() {
-  const result =
+  const shareUrl =
+    "https://stella-archive.github.io/starrail-quiz/";
+
+  const shareText =
     `崩壊スターレイルクイズ\n` +
     `正解数：${solved.size}/${characters.length}\n` +
-    `タイム：${formatTime(elapsed)}`;
+    `タイム：${formatTime(elapsed)}\n\n` +
+    `クイズに挑戦してみよう！`;
 
-  try {
-    if (navigator.share) {
-      await navigator.share({
-        title: "崩壊スターレイルクイズ",
-        text: result
-      });
-    } else {
-      await navigator.clipboard.writeText(result);
-      message.textContent = "結果をコピーしました！";
+  const shareData = {
+    title: "Character Name Quiz",
+    text: shareText,
+    url: shareUrl
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        message.textContent = "共有できませんでした。";
+      }
     }
-  } catch (error) {
-    if (error.name !== "AbortError") {
-      message.textContent = "シェアできませんでした。";
+  } else {
+    try {
+      await navigator.clipboard.writeText(
+        `${shareText}\n${shareUrl}`
+      );
+      message.textContent =
+        "共有用の結果をコピーしたよ！";
+    } catch (error) {
+      message.textContent =
+        "コピーできませんでした。";
     }
   }
 }
