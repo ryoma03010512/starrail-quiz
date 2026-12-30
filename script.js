@@ -548,7 +548,9 @@ function renderCharacters() {
   </div>
   <div class="character-detail">
     <span>運命</span>
-    <strong>${character.path}</strong>
+    <strong class="path-${character.path}">
+      ${character.path}
+    </strong>
   </div>
 `;
 

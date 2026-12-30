@@ -506,3 +506,58 @@ body > * {
 .attribute-虚数 {
   color: #f2d477 !important;
 }
+
+/* =================================
+   運命ごとのカラー
+================================= */
+
+/* 壊滅 */
+.path-壊滅 {
+  color: #E87968 !important;
+}
+
+/* 巡狩 */
+.path-巡狩 {
+  color: #65B8E8 !important;
+}
+
+/* 知恵 */
+.path-知恵 {
+  color: #B9A0E8 !important;
+}
+
+/* 調和：ピンク → 紫 */
+.path-調和 {
+  background: linear-gradient(90deg, #E9A6D5, #A98BE8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 虚無：ミステリアスパープル */
+.path-虚無 {
+  background: linear-gradient(90deg, #7046A5, #C49BE8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 存護 */
+.path-存護 {
+  color: #D9AD55 !important;
+}
+
+/* 豊穣 */
+.path-豊穣 {
+  color: #79B98B !important;
+}
+
+/* 記憶 */
+.path-記憶 {
+  color: #83D9E8 !important;
+}
+
+/* 愉悦 */
+.path-愉悦 {
+  color: #F08AB5 !important;
+}
