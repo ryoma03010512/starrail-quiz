@@ -412,3 +412,97 @@ body > * {
   line-height: 1.8;
   letter-spacing: 0.04em;
 }
+
+/* =================================
+   キャラクター情報
+================================= */
+
+.character-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.character-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 4px 7px;
+  border: 1px solid rgba(160, 170, 210, 0.2);
+  border-radius: 4px;
+  background: rgba(100, 120, 170, 0.12);
+}
+
+.character-detail span {
+  font-size: 10px;
+  color: #929db8;
+  letter-spacing: 1px;
+}
+
+.character-detail strong {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e4e8ff;
+  letter-spacing: 1px;
+}
+
+/* キャラクターカードの情報をコンパクトに */
+
+.character-name {
+  font-size: 13px;
+  line-height: 1.3;
+  margin-top: 5px;
+}
+
+.character-info {
+  gap: 3px;
+  margin-top: 5px;
+}
+
+.character-detail {
+  padding: 2px 5px;
+  gap: 3px;
+}
+
+.character-detail span {
+  font-size: 8px;
+  letter-spacing: 0;
+}
+
+.character-detail strong {
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+/* 属性ごとのカラー */
+
+.attribute-物理 {
+  color: #ffffff !important;
+}
+
+.attribute-炎 {
+  color: #ff765e !important;
+}
+
+.attribute-氷 {
+  color: #8bdcff !important;
+}
+
+.attribute-雷 {
+  color: #c99aff !important;
+}
+
+.attribute-風 {
+  color: #65d9b5 !important;
+}
+
+.attribute-量子 {
+  color: #d78bff !important;
+}
+
+.attribute-虚数 {
+  color: #f2d477 !important;
+}

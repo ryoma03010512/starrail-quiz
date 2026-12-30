@@ -104,6 +104,113 @@ const characterData = [
   ["yukong", "御空", "Yukong", "ぎょくう"]
 ];
 
+
+const characterDetails = {
+  // ★5キャラクター
+  "acheron": ["雷", "虚無"],
+  "aeon-aha": ["量子", "愉悦"],
+  "aglaea": ["雷", "記憶"],
+  "anaxa": ["風", "知恵"],
+  "archer": ["量子", "巡狩"],
+  "argenti": ["物理", "知恵"],
+  "ashveil": ["雷", "巡狩"],
+  "astra-yao": ["量子", "調和"],
+  "aventurine": ["虚数", "存護"],
+  "aventurine-waveflair": ["量子", "愉悦"],
+  "bailu": ["雷", "豊穣"],
+  "black-swan": ["風", "虚無"],
+  "blade": ["風", "壊滅"],
+  "boothill": ["物理", "巡狩"],
+  "bronya": ["風", "調和"],
+  "castorice": ["量子", "記憶"],
+  "cerydra": ["風", "調和"],
+  "cipher": ["量子", "虚無"],
+  "clara": ["物理", "壊滅"],
+  "cyrene": ["氷", "記憶"],
+  "dan-heng-il": ["虚数", "壊滅"],
+  "dan-heng-permansor": ["物理", "存護"],
+  "trailblazer-destruction": ["物理", "壊滅"],
+  "dr-ratio": ["虚数", "巡狩"],
+  "trailblazer-elation": ["雷", "愉悦"],
+  "ellen": ["氷", "壊滅"],
+  "evanescia": ["物理", "愉悦"],
+  "evernight": ["氷", "記憶"],
+  "feixiao": ["風", "巡狩"],
+  "firefly": ["炎", "壊滅"],
+  "fu-xuan": ["量子", "存護"],
+  "fugue": ["炎", "虚無"],
+  "gepard": ["氷", "存護"],
+  "gilgamesh": ["雷", "壊滅"],
+  "trailblazer-harmony": ["虚数", "調和"],
+  "himeko": ["炎", "知恵"],
+  "himeko-nova": ["炎", "知恵"],
+  "huohuo": ["風", "豊穣"],
+  "hyacine": ["風", "記憶"],
+  "hysilens": ["物理", "虚無"],
+  "jade": ["量子", "知恵"],
+  "jiaoqiu": ["炎", "虚無"],
+  "jing-yuan": ["雷", "知恵"],
+  "jingliu": ["氷", "壊滅"],
+  "kafka": ["雷", "虚無"],
+  "lingsha": ["炎", "豊穣"],
+  "luocha": ["虚数", "豊穣"],
+  "mortenax-blade": ["炎", "虚無"],
+  "mydei": ["虚数", "壊滅"],
+  "pearl": ["氷", "愉悦"],
+  "phainon": ["物理", "壊滅"],
+  "trailblazer-preservation": ["炎", "存護"],
+  "rappa": ["虚数", "知恵"],
+  "trailblazer-remembrance": ["氷", "記憶"],
+  "rin-tohsaka": ["量子", "知恵"],
+  "robin": ["物理", "調和"],
+  "robin-summeretto": ["風", "記憶"],
+  "ruan-mei": ["氷", "調和"],
+  "saber": ["風", "壊滅"],
+  "seele": ["量子", "巡狩"],
+  "silver-wolf": ["量子", "虚無"],
+  "silver-wolf-999": ["虚数", "愉悦"],
+  "sparkle": ["量子", "調和"],
+  "sparxie": ["炎", "愉悦"],
+  "sunday": ["虚数", "調和"],
+  "the-dahlia": ["炎", "虚無"],
+  "the-herta": ["氷", "知恵"],
+  "topaz": ["炎", "巡狩"],
+  "tribbie": ["量子", "調和"],
+  "welt": ["虚数", "虚無"],
+  "yanqing": ["氷", "巡狩"],
+  "yao-guang": ["物理", "愉悦"],
+  "yunli": ["物理", "壊滅"],
+
+  // ★4キャラクター
+  "arlan": ["雷", "壊滅"],
+  "asta": ["炎", "調和"],
+  "dan-heng": ["風", "巡狩"],
+  "gallagher": ["炎", "豊穣"],
+  "guinaifen": ["炎", "虚無"],
+  "hanya": ["物理", "調和"],
+  "herta": ["氷", "知恵"],
+  "hook": ["炎", "壊滅"],
+  "luka": ["物理", "虚無"],
+  "lynx": ["量子", "豊穣"],
+  "misha": ["氷", "壊滅"],
+  "moze": ["雷", "巡狩"],
+  "natasha": ["物理", "豊穣"],
+  "pela": ["氷", "虚無"],
+  "march7": ["氷", "存護"],
+  "qingque": ["量子", "知恵"],
+  "sampo": ["風", "虚無"],
+  "serval": ["雷", "知恵"],
+  "sushang": ["物理", "巡狩"],
+  "march7-hunt": ["虚数", "巡狩"],
+  "tingyun": ["雷", "調和"],
+  "xueyi": ["量子", "壊滅"],
+  "yukong": ["虚数", "調和"]
+};
+
+
+
+
+
 const releaseDates = {
   // 星5
   "acheron": "2024-03-27",
@@ -236,18 +343,24 @@ const characters = [
   ({ data, rarity }) => {
     const [id, name, englishName, reading, customAliases] = data;
 
+    const [attribute, path] = characterDetails[id] || ["未設定", "未設定"];
+
     return {
-      id,
-      name,
-      rarity,
-      aliases: [
-        englishName,
-        reading,
-        ...(customAliases || [])
-      ].filter(Boolean),
-      image: "",
-      hint: "キャラクター名を思い出してみよう！"
-    };
+  id,
+  name,
+  rarity,
+
+  attribute,
+  path,
+
+  aliases: [
+    englishName,
+    reading,
+    ...(customAliases || [])
+  ].filter(Boolean),
+  image: "",
+  hint: "キャラクター名を思い出してみよう！"
+};
   }
 );
 
@@ -388,6 +501,7 @@ function updateStatus() {
    キャラクター表示
 ================================= */
 
+
 function renderCharacters() {
   grid.innerHTML = "";
 
@@ -411,21 +525,40 @@ function renderCharacters() {
 
     card.appendChild(number);
 
-    if (isSolved && character.image) {
-      const img = document.createElement("img");
-      img.src = character.image;
-      img.alt = character.name;
-      card.appendChild(img);
-    }
-
     const name = document.createElement("div");
     name.className = "character-name";
     name.textContent = isSolved ? character.name : "？？？";
 
     card.appendChild(name);
+
+    // 属性・運命の表示
+    const info = document.createElement("div");
+    info.className = "character-info";
+
+    if (isSolved) {
+  const info = document.createElement("div");
+  info.className = "character-info";
+
+  info.innerHTML = `
+  <div class="character-detail">
+    <span>属性</span>
+    <strong class="attribute-${character.attribute}">
+      ${character.attribute}
+    </strong>
+  </div>
+  <div class="character-detail">
+    <span>運命</span>
+    <strong>${character.path}</strong>
+  </div>
+`;
+
+  card.appendChild(info);
+}
+
     grid.appendChild(card);
   });
 }
+
 
 
 
@@ -629,93 +762,6 @@ loadData();
 renderCharacters();
 updateStatus();
 
-/* =================================
-   キャラクター画像の自動取得
-================================= */
-const manualImageIds = {
-  "開拓者・壊滅": "8002",
-  
-};
 
 
-async function loadCharacterImages() {
-  const imageBase =
-    "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/";
-
-  const apiUrl =
-    "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/index_new/jp/characters.json";
-
-  try {
-    // 日本語キャラクターデータを取得
-    const response = await fetch(apiUrl);
-
-    if (!response.ok) {
-      throw new Error("キャラクターデータを取得できませんでした");
-    }
-
-    const data = await response.json();
-    const apiCharacters = Object.values(data);
-
-    console.log("APIのキャラ数:", apiCharacters.length);
-
-    // 名前を比較しやすくする
-    const normalizeForImage = value =>
-      String(value || "")
-        .toLowerCase()
-        .replace(/[\s\p{P}\p{S}]/gu, "");
-
-    const missingCharacters = [];
-
-    characters.forEach(character => {
-      // 日本語名・英語名・読み方・追加別名を照合
-      const names = [
-        character.name,
-        ...character.aliases
-      ].map(normalizeForImage);
-
-      const match = apiCharacters.find(apiCharacter => {
-        const apiName = normalizeForImage(apiCharacter.name);
-        return names.includes(apiName);
-      });
-
-      if (match && match.icon) {
-        character.image = imageBase + match.icon;
-      } else {
-        missingCharacters.push(character.name);
-      }
-
-      if (character.name === "三月なのか・巡狩") {
-  character.image = imageBase + "icon/character/1224.png";
-}
-
-// 開拓者の別形態の画像を指定
-const manualImagePaths = {
-  "開拓者・存護": "icon/character/8004.png",
-  "開拓者・調和": "icon/character/8006.png",
-  "開拓者・記憶": "icon/character/8008.png",
-  "開拓者・愉悦": "icon/character/8010.png"
-};
-
-if (manualImagePaths[character.name]) {
-  character.image = imageBase + manualImagePaths[character.name];
-}
-      // 開拓者・壊滅の画像は今まで通り指定
-      if (character.id === "trailblazer-destruction") {
-        character.image = imageBase + "icon/character/8002.png";
-      }
-    });
-
-    console.log("画像取得完了！");
-    console.log("画像が見つからなかったキャラ:", missingCharacters);
-
-    renderCharacters();
-
-  } catch (error) {
-    console.error("画像取得エラー:", error);
-
-    message.textContent =
-      "画像を取得できませんでした。時間をおいて再読み込みしてください。";
-  }
-}
-
-loadCharacterImages();
+renderCharacters();
